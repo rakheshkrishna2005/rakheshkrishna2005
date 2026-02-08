@@ -39,13 +39,6 @@
   </a>
 </p>
 
-## <h3 align="center">Contributions</h3>
-<p align="center">
-  <a href="https://github.com/rakheshkrishna2005?tab=repositories">
-    <img src="https://ghchart.rshah.org/rakheshkrishna2005" />
-  </a>
-</p>
-
 ## <h3 align="center">Featured Projects</h3>
 <table align="center" style="border-collapse: collapse; width: 90%;">
   <tbody>
@@ -99,6 +92,13 @@
     </tr>
   </tbody>
 </table>
+
+## <h3 align="center">Contributions</h3>
+<p align="center">
+  <a href="https://github.com/rakheshkrishna2005?tab=repositories">
+    <img src="https://ghchart.rshah.org/rakheshkrishna2005" />
+  </a>
+</p>
 
 <!-- > 
 ## <h3 align="center">GitHub Stats</h3>
