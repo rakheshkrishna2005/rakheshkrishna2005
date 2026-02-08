@@ -64,7 +64,7 @@
         🤖 <a href="https://github.com/rakheshkrishna2005/ragflow">RagFlow API</a>
       </td>
       <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        A robust RAG API with Bearer authentication built using Gemini embeddings, FAISS, LangChain, and Groq for efficient retrieval and generation.
+        A robust RAG API with Bearer authentication for efficient retrieval and generation.
       </td>
     </tr>
     <tr>
@@ -72,7 +72,7 @@
         🎙️ <a href="https://github.com/rakheshkrishna2005/EchoStream">EchoStream API</a>
       </td>
       <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        An audio transcription and AI insights platform supporting real-time processing with queues, workers, and scalable backend services.
+        Audio transcription and AI insights platform supporting real-time processing with queues, workers.
       </td>
     </tr>
     <tr>
