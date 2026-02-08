@@ -48,16 +48,6 @@
 
 ## <h3 align="center">Featured Projects</h3>
 <table align="center" style="border-collapse: collapse; width: 90%;">
-  <thead>
-    <tr>
-      <th align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        Project Name
-      </th>
-      <th align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        Description
-      </th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
       <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
