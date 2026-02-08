@@ -24,15 +24,13 @@
   </a>
 </p>
 
-<!--
-<p align="center">
+<!-- <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,java,html,css,js,ts,react,nextjs,nodejs,express,tailwind,graphql" />
     <br/>
     <img src="https://skillicons.dev/icons?i=django,flask,fastapi,mysql,postgresql,supabase,mongodb,sklearn,pytorch,tensorflow,opencv,docker" />
   </a>
-</p>
--->
+</p> -->
 
 ## <h3 align="center">Dev Tools</h3>
 <p align="center">
@@ -47,6 +45,70 @@
     <img src="https://ghchart.rshah.org/rakheshkrishna2005" />
   </a>
 </p>
+
+## <h3 align="center">Featured Projects</h3>
+<table align="center" style="border-collapse: collapse; width: 90%;">
+  <thead>
+    <tr>
+      <th align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        Project Name
+      </th>
+      <th align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        Description
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        🤖 <a href="https://github.com/rakheshkrishna2005/ragflow">RagFlow API</a>
+      </td>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        A robust RAG API with Bearer authentication built using Gemini embeddings, FAISS, LangChain, and Groq for efficient retrieval and generation.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        🎙️ <a href="https://github.com/rakheshkrishna2005/EchoStream">EchoStream API</a>
+      </td>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        An audio transcription and AI insights platform supporting real-time processing with queues, workers, and scalable backend services.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        📝 <a href="https://github.com/rakheshkrishna2005/LiveDocs">LiveDocs</a>
+      </td>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        A full-stack real-time collaborative document editor with cursor tracking and live updates.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        📰 <a href="https://github.com/rakheshkrishna2005/NewsSpyder">News Spyder</a>
+      </td>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        An AI-powered web scraper that collects, summarizes, and delivers news using NLP techniques.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        👁️ <a href="https://github.com/rakheshkrishna2005/Vision-X">Vision X</a>
+      </td>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        A real-time object detection and tracking application powered by YOLOv8 and computer vision techniques.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        🛣️ <a href="https://github.com/rakheshkrishna2005/SiteVision-AI">SiteVision AI</a>
+      </td>
+      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
+        An AI-driven road construction activity and progress monitoring system using computer vision and deep learning.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- > 
 ## <h3 align="center">GitHub Stats</h3>
