@@ -88,7 +88,7 @@
         📰 <a href="https://github.com/rakheshkrishna2005/NewsSpyder">News Spyder</a>
       </td>
       <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        An AI-powered web scraper that collects, summarizes, and delivers news using NLP techniques.
+        AI-powered web scraper that collects, summarizes, and delivers news using NLP techniques.
       </td>
     </tr>
     <tr>
@@ -96,7 +96,7 @@
         👁️ <a href="https://github.com/rakheshkrishna2005/Vision-X">Vision X</a>
       </td>
       <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        A real-time object detection and tracking application powered by YOLOv8 and computer vision techniques.
+        Real-time object detection and tracking application powered by YOLOv8 and computer vision techniques.
       </td>
     </tr>
     <tr>
@@ -104,7 +104,7 @@
         🛣️ <a href="https://github.com/rakheshkrishna2005/SiteVision-AI">SiteVision AI</a>
       </td>
       <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        An AI-driven road construction activity and progress monitoring system using computer vision and deep learning.
+        AI-driven road construction activity and progress monitoring using computer vision and deep learning.
       </td>
     </tr>
   </tbody>
