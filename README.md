@@ -93,6 +93,7 @@
   </tbody>
 </table>
 
+<!-- > 
 ## <h3 align="center">Contributions</h3>
 <p align="center">
   <a href="https://github.com/rakheshkrishna2005?tab=repositories">
@@ -100,7 +101,6 @@
   </a>
 </p>
 
-<!-- > 
 ## <h3 align="center">GitHub Stats</h3>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakheshkrishna2005&theme=radical&card_width=500" alt="GitHub Readme Streak Stats">
