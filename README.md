@@ -1,174 +1,77 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1283D1&height=80&section=header" style="width: 100%; height: auto;" />
+# 👋 Hi, I'm Rakhesh Krishna - AI/ML & Software Engineer!
 
-<div align="center">
-  <h3>👋 Hi, I'm Rakhesh Krishna - AI/ML & Software Engineer!</h3>
-</div>
+Building AI agents, backend systems, and automation solutions that turn complex workflows into reliable software.
 
-##
+## Contact Me
 
-<h3 align="center">Contact Me</h3>
-<div align="center">
-    <a href="https://www.linkedin.com/in/rakhesh-krishna-p" target="_blank" rel="noopener noreferrer"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" height="25" alt="LinkedIn"></a>
-    <a href="mailto:rakheshkrishnap@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" height="25" alt="Gmail"></a>
-    <a href="https://rakheshkrishna.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-View-blue" height="25" alt="Portfolio Website"></a>
-    <a href="https://rakheshkrishna.vercel.app/#achievements" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Achievements-View-blue" height="25" alt="Achievements"></a>
-    <img src="https://komarev.com/ghpvc/?username=rakheshkrishna2005&label=Profile%20Views&color=0e75b6&style=flat" height="25" alt="Profile Views">
-</div>
+<p>
+  <a href="mailto:rakheshkrishnap@gmail.com"><img src="./icons/Gmail-Dark.svg" width="48" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rakhesh-krishna-p" target="_blank" rel="noopener noreferrer"><img src="./icons/LinkedIn.svg" width="48" height="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://rakheshkrishna.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./icons/Portfolio-Dark.svg" width="48" height="48" alt="Portfolio" /></a>
+</p>
 
-## <h3 align="center">Tech Stack</h3>
-<p align="center">
+## Languages
+
+<p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,html,css,js,ts,react,nextjs,tailwind,nodejs,express" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,postgresql,mongodb,supabase,sklearn,pytorch,tensorflow,opencv,docker" />
+    <img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css" />
   </a>
 </p>
 
-<!-- <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,html,css,js,ts,react,nextjs,nodejs,express,tailwind,graphql" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=django,flask,fastapi,mysql,postgresql,supabase,mongodb,sklearn,pytorch,tensorflow,opencv,docker" />
-  </a>
-</p> -->
+## Web, Backend & Databases
 
-## <h3 align="center">Dev Tools</h3>
-<p align="center">
+<p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,github,git,bash,postman,vercel,anaconda,notion,powershell,windows" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,flask,postgresql,mysql,mongodb" />
   </a>
 </p>
 
-## <h3 align="center">Featured Projects</h3>
-<table align="center" style="border-collapse: collapse; width: 90%;">
-  <tbody>
-    <tr>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        🤖 <a href="https://github.com/rakheshkrishna2005/ragflow">RagFlow API</a>
-      </td>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        A robust RAG API with Bearer authentication for efficient retrieval and generation.
-      </td>
-    </tr>
-    <tr>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        🎙️ <a href="https://github.com/rakheshkrishna2005/EchoStream">EchoStream API</a>
-      </td>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        Audio transcription and AI insights platform supporting real-time processing with queues, workers.
-      </td>
-    </tr>
-    <tr>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        📝 <a href="https://github.com/rakheshkrishna2005/LiveDocs">LiveDocs</a>
-      </td>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        A full-stack real-time collaborative document editor with cursor tracking and live updates.
-      </td>
-    </tr>
-    <tr>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        📰 <a href="https://github.com/rakheshkrishna2005/NewsSpyder">News Spyder</a>
-      </td>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        AI-powered web scraper that collects, summarizes, and delivers news using NLP techniques.
-      </td>
-    </tr>
-    <tr>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        👁️ <a href="https://github.com/rakheshkrishna2005/Vision-X">Vision X</a>
-      </td>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        Real-time object detection and tracking application powered by YOLOv8 and computer vision techniques.
-      </td>
-    </tr>
-    <tr>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        🛣️ <a href="https://github.com/rakheshkrishna2005/SiteVision-AI">SiteVision AI</a>
-      </td>
-      <td align="center" style="border: 1px solid #ddd; padding: 10px; text-align: center;">
-        AI-driven road construction activity and progress monitoring using computer vision and deep learning.
-      </td>
-    </tr>
-  </tbody>
-</table>
+## AI/ML & LLM Systems
 
-<!-- > 
-## <h3 align="center">Contributions</h3>
-<p align="center">
-  <a href="https://github.com/rakheshkrishna2005?tab=repositories">
-    <img src="https://ghchart.rshah.org/rakheshkrishna2005" />
-  </a>
+<p>
+  <img src="./icons/MCP-Dark.svg" width="48" height="48" alt="MCP" />
+  <img src="./icons/LangChain-Dark.svg" width="48" height="48" alt="LangChain" />&nbsp;
+  <img src="./icons/LangGraph-Dark.svg" width="48" height="48" alt="LangGraph" />&nbsp;
+  <img src="./icons/HuggingFace-Dark.svg" width="48" height="48" alt="Hugging Face Transformers" />&nbsp;
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv" />
+  </a>&nbsp;
 </p>
 
-## <h3 align="center">GitHub Stats</h3>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakheshkrishna2005&theme=radical&card_width=500" alt="GitHub Readme Streak Stats">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakheshkrishna2005&show_icons=true&theme=radical&rank_icon=github&card_width=500" alt="GitHub Stats">
-</div> -->
+## Test Automation
 
-<!--
-<h3 align="center">GSSOC Badges</h3>
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github.com/rakheshkrishna2005/rakheshkrishna2005/blob/main/images/5.png" alt="Badge 1" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://github.com/rakheshkrishna2005/rakheshkrishna2005/blob/main/images/4.png" alt="Badge 2" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://github.com/rakheshkrishna2005/rakheshkrishna2005/blob/main/images/3.png" alt="Badge 3" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://github.com/rakheshkrishna2005/rakheshkrishna2005/blob/main/images/2.png" alt="Badge 4" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://github.com/rakheshkrishna2005/rakheshkrishna2005/blob/main/images/1.png" alt="Badge 5" width="100">
-      <br>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="./icons/Playwright-Dark.svg" width="48" height="48" alt="Playwright" />&nbsp;
+  <img src="./icons/Appium-Dark.svg" width="48" height="48" alt="Appium" />&nbsp;
+  <img src="./icons/RobotFramework-Dark.svg" width="48" height="48" alt="Robot Framework" />&nbsp;
+  <img src="./icons/Pytest-Dark.svg" width="48" height="48" alt="Pytest" />
+</p>
 
-<h3 align="center">LeetCode Badges</h3>
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://assets.leetcode.com/static_assets/marketing/2024-100-lg.png" alt="Badge 2024-50" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://assets.leetcode.com/static_assets/marketing/2024-50-lg.png" alt="Badge 2024-09" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://leetcode.com/static/images/badges/dcc-2024-10.png" alt="Badge 2024-09" width="100">
-      <br>
-    </td>
-    <td align="center">
-      <img src="https://leetcode.com/static/images/badges/dcc-2024-9.png" alt="Badge 2024-09" width="100">
-      <br>
-    </td>
-    <td align="center">
-        <img src="https://leetcode.com/static/images/badges/dcc-2024-8.png" alt="Badge 2024-08" width="100">
-        <br>
-    </td>
-  </tr>
-</table>
--->
+## Cloud, DevOps & Tools
 
-<!--
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="auto" alt="Centered GIF">
-</div>
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=azure,docker,githubactions,git,github,bash,postman,vscode,vercel" />
+  </a>&nbsp;
+  <img src="./icons/Jira-Dark.svg" width="48" height="48" alt="Jira" />&nbsp;
+  <img src="./icons/Confluence-Dark.svg" width="48" height="48" alt="Confluence" />
+</p>
 
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakheshkrishna2005&bg_color=0d1117&color=ffffff&line=00ff88&point=ffffff&area=true&hide_border=true">
-</div>
--->
+## Patents & Publications
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1283D1&height=80&section=footer" style="width: 100%; height: auto;" />
+| Type | Title |
+| :--- | :--- |
+| 📄 [IEEE Publication](https://ieeexplore.ieee.org/document/11736795/) | Real-Time Pothole Detection and Measurement using Computer Vision |
+| 💡 Patent | AI-Driven Road Construction Activity and Progress Monitoring System |
+| 💡 Patent | Real-Time Pothole Detection and Measurement using Computer Vision |
+
+## Featured Projects
+
+| Project | Description |
+| :--- | :--- |
+| 🤖 [RagFlow API](https://github.com/rakheshkrishna2005/ragflow) | A robust RAG API with Bearer authentication for efficient retrieval and generation. |
+| 🎙️ [EchoStream API](https://github.com/rakheshkrishna2005/EchoStream) | Audio transcription and AI insights platform supporting real-time processing with queues, workers. |
+| 📝 [LiveDocs](https://github.com/rakheshkrishna2005/LiveDocs) | A full-stack real-time collaborative document editor with cursor tracking and live updates. |
+| 📰 [News Spyder](https://github.com/rakheshkrishna2005/NewsSpyder) | AI-powered web scraper that collects, summarizes, and delivers news using NLP techniques. |
+| 👁️ [Vision X](https://github.com/rakheshkrishna2005/Vision-X) | Real-time object detection and tracking application powered by YOLOv8 and computer vision techniques. |
+| 🛣️ [SiteVision AI](https://github.com/rakheshkrishna2005/SiteVision-AI) | AI-driven road construction activity and progress monitoring using computer vision and deep learning. |
