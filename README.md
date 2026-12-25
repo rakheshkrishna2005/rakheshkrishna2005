@@ -5,56 +5,73 @@ Building AI agents, backend systems, and automation solutions that turn complex 
 ## Contact Me
 
 <p>
-  <a href="mailto:rakheshkrishnap@gmail.com"><img src="./icons/Gmail-Dark.svg" width="48" height="48" alt="Email" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/rakhesh-krishna-p" target="_blank" rel="noopener noreferrer"><img src="./icons/LinkedIn.svg" width="48" height="48" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://rakheshkrishna.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./icons/Portfolio-Dark.svg" width="48" height="48" alt="Portfolio" /></a>
+  <a href="mailto:rakheshkrishnap@gmail.com"><img src="./icons/contact/Gmail-Dark.svg" width="48" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rakhesh-krishna-p" target="_blank" rel="noopener noreferrer"><img src="./icons/contact/LinkedIn.svg" width="48" height="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://rakheshkrishna.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./icons/contact/Portfolio-Dark.svg" width="48" height="48" alt="Portfolio" /></a>
 </p>
 
 ## Languages
 
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css" />
-  </a>
+  <img src="./icons/languages/Python-Dark.svg" width="48" height="48" alt="Python" />&nbsp;
+  <img src="./icons/languages/Java-Dark.svg" width="48" height="48" alt="Java" />&nbsp;
+  <img src="./icons/languages/JavaScript.svg" width="48" height="48" alt="JavaScript" />&nbsp;
+  <img src="./icons/languages/TypeScript.svg" width="48" height="48" alt="TypeScript" />&nbsp;
+  <img src="./icons/languages/HTML.svg" width="48" height="48" alt="HTML" />&nbsp;
+  <img src="./icons/languages/CSS.svg" width="48" height="48" alt="CSS" />
 </p>
 
 ## Web, Backend & Databases
 
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,flask,postgresql,mysql,mongodb" />
-  </a>
+  <img src="./icons/web-backend/React-Dark.svg" width="48" height="48" alt="React" />&nbsp;
+  <img src="./icons/web-backend/NextJS-Dark.svg" width="48" height="48" alt="Next.js" />&nbsp;
+  <img src="./icons/web-backend/TailwindCSS-Dark.svg" width="48" height="48" alt="Tailwind CSS" />&nbsp;
+  <img src="./icons/web-backend/NodeJS-Dark.svg" width="48" height="48" alt="Node.js" />&nbsp;
+  <img src="./icons/web-backend/ExpressJS-Dark.svg" width="48" height="48" alt="Express" />&nbsp;
+  <img src="./icons/web-backend/FastAPI.svg" width="48" height="48" alt="FastAPI" />&nbsp;
+  <img src="./icons/web-backend/Flask-Dark.svg" width="48" height="48" alt="Flask" />&nbsp;
+  <img src="./icons/web-backend/PostgreSQL-Dark.svg" width="48" height="48" alt="PostgreSQL" />&nbsp;
+  <img src="./icons/web-backend/MySQL-Dark.svg" width="48" height="48" alt="MySQL" />&nbsp;
+  <img src="./icons/web-backend/MongoDB.svg" width="48" height="48" alt="MongoDB" />
 </p>
 
 ## AI/ML & LLM Systems
 
 <p>
-  <img src="./icons/MCP-Dark.svg" width="48" height="48" alt="MCP" />
-  <img src="./icons/LangChain-Dark.svg" width="48" height="48" alt="LangChain" />&nbsp;
-  <img src="./icons/LangGraph-Dark.svg" width="48" height="48" alt="LangGraph" />&nbsp;
-  <img src="./icons/HuggingFace-Dark.svg" width="48" height="48" alt="Hugging Face Transformers" />&nbsp;
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv" />
-  </a>&nbsp;
+  <img src="./icons/ai-ml/MCP-Dark.svg" width="48" height="48" alt="MCP" />&nbsp;
+  <img src="./icons/ai-ml/LangChain-Dark.svg" width="48" height="48" alt="LangChain" />&nbsp;
+  <img src="./icons/ai-ml/LangGraph-Dark.svg" width="48" height="48" alt="LangGraph" />&nbsp;
+  <img src="./icons/ai-ml/HuggingFace-Dark.svg" width="48" height="48" alt="Hugging Face Transformers" />&nbsp;
+  <img src="./icons/ai-ml/ScikitLearn-Dark.svg" width="48" height="48" alt="Scikit-learn" />&nbsp;
+  <img src="./icons/ai-ml/PyTorch-Dark.svg" width="48" height="48" alt="PyTorch" />&nbsp;
+  <img src="./icons/ai-ml/TensorFlow-Dark.svg" width="48" height="48" alt="TensorFlow" />&nbsp;
+  <img src="./icons/ai-ml/OpenCV-Dark.svg" width="48" height="48" alt="OpenCV" />
 </p>
 
 ## Test Automation
 
 <p>
-  <img src="./icons/Playwright-Dark.svg" width="48" height="48" alt="Playwright" />&nbsp;
-  <img src="./icons/Appium-Dark.svg" width="48" height="48" alt="Appium" />&nbsp;
-  <img src="./icons/RobotFramework-Dark.svg" width="48" height="48" alt="Robot Framework" />&nbsp;
-  <img src="./icons/Pytest-Dark.svg" width="48" height="48" alt="Pytest" />
+  <img src="./icons/automation/Playwright-Dark.svg" width="48" height="48" alt="Playwright" />&nbsp;
+  <img src="./icons/automation/Appium-Dark.svg" width="48" height="48" alt="Appium" />&nbsp;
+  <img src="./icons/automation/RobotFramework-Dark.svg" width="48" height="48" alt="Robot Framework" />&nbsp;
+  <img src="./icons/automation/Pytest-Dark.svg" width="48" height="48" alt="Pytest" />
 </p>
 
 ## Cloud, DevOps & Tools
 
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=azure,docker,githubactions,git,github,bash,postman,vscode,vercel" />
-  </a>&nbsp;
-  <img src="./icons/Jira-Dark.svg" width="48" height="48" alt="Jira" />&nbsp;
-  <img src="./icons/Confluence-Dark.svg" width="48" height="48" alt="Confluence" />
+  <img src="./icons/cloud-tools/Azure-Dark.svg" width="48" height="48" alt="Azure" />&nbsp;
+  <img src="./icons/cloud-tools/Docker.svg" width="48" height="48" alt="Docker" />&nbsp;
+  <img src="./icons/cloud-tools/GithubActions-Dark.svg" width="48" height="48" alt="GitHub Actions" />&nbsp;
+  <img src="./icons/cloud-tools/Git.svg" width="48" height="48" alt="Git" />&nbsp;
+  <img src="./icons/cloud-tools/Github-Dark.svg" width="48" height="48" alt="GitHub" />&nbsp;
+  <img src="./icons/cloud-tools/Bash-Dark.svg" width="48" height="48" alt="Bash" />&nbsp;
+  <img src="./icons/cloud-tools/Postman.svg" width="48" height="48" alt="Postman" />&nbsp;
+  <img src="./icons/cloud-tools/VSCode-Dark.svg" width="48" height="48" alt="VS Code" />&nbsp;
+  <img src="./icons/cloud-tools/Vercel-Dark.svg" width="48" height="48" alt="Vercel" />&nbsp;
+  <img src="./icons/cloud-tools/Jira-Dark.svg" width="48" height="48" alt="Jira" />&nbsp;
+  <img src="./icons/cloud-tools/Confluence-Dark.svg" width="48" height="48" alt="Confluence" />
 </p>
 
 ## Patents & Publications
