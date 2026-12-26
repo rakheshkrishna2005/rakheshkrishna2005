@@ -10,6 +10,8 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <a href="https://rakheshkrishna.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./icons/contact/Portfolio-Dark.svg" width="48" height="48" alt="Portfolio" /></a>
 </p>
 
+---
+
 ### Languages
 
 <p>
@@ -74,6 +76,8 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <img src="./icons/cloud-tools/Confluence-Dark.svg" width="48" height="48" alt="Confluence" />
 </p>
 
+---
+
 ### Patents & Publications
 
 | Type | Title |
@@ -81,6 +85,8 @@ Building AI agents, backend systems, and automation solutions that turn complex 
 | 📄 [IEEE Publication](https://ieeexplore.ieee.org/document/11736795/) | Real-Time Pothole Detection and Measurement using Computer Vision |
 | 💡 Patent | AI-Driven Road Construction Activity and Progress Monitoring System |
 | 💡 Patent | Real-Time Pothole Detection and Measurement using Computer Vision |
+
+---
 
 ### Featured Projects
 
