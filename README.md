@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Rakhesh Krishna - AI/ML & Software Engineer!
+## 👋 Hi, I'm Rakhesh Krishna - AI/ML & Software Engineer!
 
 Building AI agents, backend systems, and automation solutions that turn complex workflows into reliable software.
 
-## Contact Me
+### Contact Me
 
 <p>
   <a href="mailto:rakheshkrishnap@gmail.com"><img src="./icons/contact/Gmail-Dark.svg" width="48" height="48" alt="Email" /></a>&nbsp;
@@ -10,7 +10,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <a href="https://rakheshkrishna.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./icons/contact/Portfolio-Dark.svg" width="48" height="48" alt="Portfolio" /></a>
 </p>
 
-## Languages
+### Languages
 
 <p>
   <img src="./icons/languages/Python-Dark.svg" width="48" height="48" alt="Python" />&nbsp;
@@ -21,7 +21,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <img src="./icons/languages/CSS.svg" width="48" height="48" alt="CSS" />
 </p>
 
-## Web, Backend & Databases
+### Web, Backend & Databases
 
 <p>
   <img src="./icons/web-backend/React-Dark.svg" width="48" height="48" alt="React" />&nbsp;
@@ -36,7 +36,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <img src="./icons/web-backend/MongoDB.svg" width="48" height="48" alt="MongoDB" />
 </p>
 
-## AI/ML & LLM Systems
+### AI/ML & LLM Systems
 
 <p>
   <img src="./icons/ai-ml/MCP-Dark.svg" width="48" height="48" alt="MCP" />&nbsp;
@@ -49,7 +49,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <img src="./icons/ai-ml/OpenCV-Dark.svg" width="48" height="48" alt="OpenCV" />
 </p>
 
-## Test Automation
+### Test Automation
 
 <p>
   <img src="./icons/automation/Playwright-Dark.svg" width="48" height="48" alt="Playwright" />&nbsp;
@@ -58,7 +58,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <img src="./icons/automation/Pytest-Dark.svg" width="48" height="48" alt="Pytest" />
 </p>
 
-## Cloud, DevOps & Tools
+### Cloud, DevOps & Tools
 
 <p>
   <img src="./icons/cloud-tools/Azure-Dark.svg" width="48" height="48" alt="Azure" />&nbsp;
@@ -74,7 +74,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
   <img src="./icons/cloud-tools/Confluence-Dark.svg" width="48" height="48" alt="Confluence" />
 </p>
 
-## Patents & Publications
+### Patents & Publications
 
 | Type | Title |
 | :--- | :--- |
@@ -82,7 +82,7 @@ Building AI agents, backend systems, and automation solutions that turn complex 
 | 💡 Patent | AI-Driven Road Construction Activity and Progress Monitoring System |
 | 💡 Patent | Real-Time Pothole Detection and Measurement using Computer Vision |
 
-## Featured Projects
+### Featured Projects
 
 | Project | Description |
 | :--- | :--- |
